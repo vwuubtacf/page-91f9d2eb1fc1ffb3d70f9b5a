@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "03b22f6b132945cb6e0f81b8",
+  "owner": "vwuubtacf",
+  "repo": "page-91f9d2eb1fc1ffb3d70f9b5a",
+  "title": "MGNB",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "91f9d2eb1fc1ffb3d70f9b5a",
+      "a": "MGNB",
+      "b": "2027官方最新地址导航",
+      "entity": "MGNB",
+      "brand": "MGNB",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d1979994ccc95b173b0c8e05fe4cc62b7346a899930da9882394db4aefef7e75",
+      "content": {
+        "primary_entity": "MGNB",
+        "keyword1": "MGNB",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，桌面、移动与路由器各有对应订阅方式。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "从基础版到团队版按需选择，导入订阅即可开始跨地区加速。",
+          "AI_CLOSING_TITLE": "选对套餐，连上更快节点",
+          "AI_DESCRIPTION": "，MGNB 提供基础版、旗舰版与团队版三档方案，分别面向轻度浏览、多设备主力使用和小团队协作。基础版每月 100GB 流量、3 台设备，按年付仅需 ¥150/年；旗舰版每月 300GB、5 台设备并优化 IPLC 专线，按年付仅需 ¥350/年；团队版每月 1000GB、20 台设备，按年付仅需 ¥850/年。订阅可导入主流客户端，按设备数量与流量需求选择即可。",
+          "AI_FEATURES_INTRO": "围绕套餐选择、设备数量与订阅周期展开，方便快速定位合适方案。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备，按年付 ¥150/年，适合轻度浏览。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备，含 IPLC 专线与流媒体解锁，按年付 ¥350/年。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备，含 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按团队规模选档",
+          "AI_GUIDE_INTRO": "先确认设备数量与月流量，再对照套餐节点类型，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "MGNB 面向跨地区访问需求，提供基础版、旗舰版与团队版三档订阅。流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，可按实际使用规模选择并按年付获得更低月均成本。",
+          "AI_HERO_SUBTITLE": "多档订阅，按设备与流量选",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "年付方案月均成本更低",
+          "AI_PLANS_INTRO": "基础版 100GB、3 台设备；旗舰版 300GB、5 台设备并含 IPLC；团队版 1000GB、20 台设备。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "统计常用设备数量与每月大致流量，确定需要哪一档套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的节点类型、设备上限与流媒体需求是否匹配。",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅链接，完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "确认使用需求",
+          "AI_STEP_TITLE_2": "查看套餐适配",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "MGNB 多设备加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版适合个人轻度使用，提供每月 100GB 流量和 3 台设备同时在线，涵盖基础流媒体解锁与普通线路节点池。若日常流量不大、连接设备少，从基础版开始比较合适。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备同时在线，每月 300GB 流量，并带有 IPLC 专线游戏加速优化与全节点原生流媒体解锁。团队版则支持 20 台设备、每月 1000GB 流量和 VIP 专属高带宽节点，适合多人共用或企业场景。",
+          "AI_FAQ_ANSWER_3": "先根据常用设备数量和每月流量估算，选择对应套餐；也可从基础版逐级向上对比。旗舰版和团队版按年付分别仅需 ¥350/年和 ¥850/年，长期使用成本更低。",
+          "AI_FAQ_ANSWER_4": "在对应系统客户端中打开订阅管理页面，粘贴订阅链接后保存并更新节点即可。不同客户端菜单名称不同，可对照界面提示逐步操作。",
+          "AI_FAQ_ANSWER_5": "设备限制取决于套餐：基础版 3 台、旗舰版 5 台、团队版 20 台同时在线。若经常多设备切换使用，建议选择旗舰版或以上；多人共用则团队版更合适。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版和团队版在设备数量上有何区别？",
+          "AI_FAQ_QUESTION_3": "如何判断自己该选哪一档套餐？",
+          "AI_FAQ_QUESTION_4": "订阅导入需要做哪些准备？",
+          "AI_FAQ_QUESTION_5": "同时在线设备数量是如何限制的？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bgfcbwd.cn",
+    "host": "bgfcbwd.cn"
+  },
+  "file_hashes": {
+    "index.html": "ab39e9054f3b47f402e1234010406c9a8e369ee83b7ec1619fb4a77baa745aed",
+    "sitemap.xml": "689b77a1f2b4ca0af12c2a31ae77c9b2d638bad2f12e5858ba488b6a19cac996",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "852e30bce5d7b7ba0ed43cbc1303b8980eeba37a4c55f71cd455b979df67d937",
+    "robots.txt": "aa5cc0a8612a5375465bf2026b20d41d1dd60fa89422bd166d0405a826eb116b",
+    "582f64e62503fb5cd158ea73b8c298e0.txt": "dbf1b5dd806ebf2e8f557b37dabae30e6cef63ef13167b018d9c442b980e1cb3"
+  },
+  "revision": "60c9ec8ee687e8b9abaab39274aa1c8dade2ac1e6bff923088798561fc51cce4"
+}
